@@ -1,0 +1,71 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden; /* чтобы полосы прокрутки не создавали “лишние” фиолетовые полосы */
+}
+
+header {
+    background-color: #6a0dad;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+header img.logo {
+    height: 100px;
+	width: auto;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+}
+
+.books {
+    display: flex;
+    flex-wrap: wrap;       /* чтобы книги переносились на следующую строку при нехватке места */
+    gap: 20px;
+    justify-content: flex-start;
+    padding: 10px;         /* добавим отступ, чтобы карточки не “прилипали” к краям */
+    overflow-x: auto;
+}
+
+.book {
+    border: 1px solid #ccc;
+    padding: 10px;
+    min-width: 200px;       /* фиксируем минимальную ширину карточки */
+    background-color: #fff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+footer {
+    background-color: #6a0dad;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
